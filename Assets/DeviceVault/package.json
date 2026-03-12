@@ -1,0 +1,12 @@
+{
+    "name": "com.ctinnovation.devicevault",
+    "displayName": "DeviceVault",
+    "author": { "name": "CT Innovation srl", "url": "https://www.ctinnovation.it/?lang=en" },
+    "version": "1.0.0",
+    "unity": "6000.3",
+    "description": "Unity package to encrypt plain or Base64 strings via platform specific vault systems",
+    "keywords": [ ],
+    "license": "MIT",
+    "category": "Other",
+    "dependencies": {}
+}
